@@ -1,28 +1,33 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=suhardianto-rimanda"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=suhardianto-rimanda&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161827916%3Fu%3Dc91531a45f06a31911b3b51bba4ab080b6a3f3d4%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=suhardianto-rimanda&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161827916%3Fu%3Dc91531a45f06a31911b3b51bba4ab080b6a3f3d4%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Suhardi's projects" />
-</picture></a>
+# Hi, I'm Suhardi
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=suhardianto-rimanda&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=suhardianto-rimanda&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+I build mobile apps with Flutter and the APIs behind them with Laravel and Flask. I also work on computer vision: my final-year project translates Indonesian Sign Language (BISINDO) from a webcam in real time.
 
-<a href="https://github.com/suhardianto-rimanda">GitHub</a> · <a href="https://suhardi.web.id">Website</a>
+Based in Indonesia · [LinkedIn](https://www.linkedin.com/in/suhardianto-rimanda)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=suhardianto-rimanda&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=suhardianto-rimanda&mode=dark&v=2026-11-11" width="100%" alt="About Suhardi: Open-source maintainer" />
-</picture>
+## Featured project
 
-### Up close
+### [Real-time BISINDO translator](https://github.com/Suhardianto-Rimanda/wordLevel_BISINDO_Recognition)
 
-<a href="https://github.com/Suhardianto-Rimanda/Mini-Warehouse"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=0&r=Mini-Warehouse&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=0&r=Mini-Warehouse&mode=dark&v=2026-11-11" width="49%" alt="Mini-Warehouse: " /></picture></a> <a href="https://github.com/Suhardianto-Rimanda/wordLevel_BISINDO_Recognition"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=1&r=wordLevel_BISINDO_Recognition&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=1&r=wordLevel_BISINDO_Recognition&mode=dark&v=2026-11-11" width="49%" alt="wordLevel_BISINDO_Recognition: " /></picture></a>
-<a href="https://github.com/Suhardianto-Rimanda/SIMProject-Mobile"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=2&r=SIMProject-Mobile&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=2&r=SIMProject-Mobile&mode=dark&v=2026-11-11" width="49%" alt="SIMProject-Mobile: " /></picture></a> <a href="https://github.com/Suhardianto-Rimanda/SIMProject-API"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=3&r=SIMProject-API&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=suhardianto-rimanda&i=3&r=SIMProject-API&mode=dark&v=2026-11-11" width="49%" alt="SIMProject-API: " /></picture></a>
+Recognizes 40 BISINDO signs from a webcam, joins them into sentences, and reads the result aloud in Indonesian. MediaPipe extracts the hand landmarks, an LSTM model classifies each sign, and a Flask web app shows the live translation.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=suhardianto-rimanda&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=suhardianto-rimanda&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+`Python` `TensorFlow` `MediaPipe` `OpenCV` `Flask`
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=suhardianto-rimanda">GitSkins</a></sub>
+## Other projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **SiMagang**<br>[App](https://github.com/Suhardianto-Rimanda/SiMagang) · [API](https://github.com/Suhardianto-Rimanda/SiMagang-API) | Internship management for admins, supervisors, and interns: tasks, learning modules, submissions, and activity reports. Built during my internship at PT Xtend Indonesia. | Flutter, Laravel |
+| **SIMProject**<br>[App](https://github.com/Suhardianto-Rimanda/SIMProject-Mobile) · [API](https://github.com/Suhardianto-Rimanda/SIMProject-API) | Point of sale and production management for a food business, with separate roles for admin, cashier, and kitchen. | Flutter, Flask, MySQL |
+| **careFacility**<br>[App](https://github.com/Suhardianto-Rimanda/careFacility) · [API](https://github.com/Suhardianto-Rimanda/careFacility-LaravelAPI) | Campus facility reporting: students and lecturers send photo reports by location, and admins follow up from a dashboard. | Flutter, Laravel, Filament |
+| **Mini Warehouse**<br>[API](https://github.com/Suhardianto-Rimanda/Mini-Warehouse) | Inventory REST API for products, categories, and stock mutations. | Laravel, Passport |
+
+## Tech stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
