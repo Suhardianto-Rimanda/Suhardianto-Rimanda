@@ -1,6 +1,6 @@
 # Hi, I'm Suhardi
 
-I build mobile apps with Flutter and the APIs behind them with Laravel and Flask. I also work on computer vision: my final-year project translates Indonesian Sign Language (BISINDO) from a webcam in real time.
+I build mobile apps with Flutter and the APIs behind them with Laravel and Flask. I also learning on computer vision: my final-year project translates Indonesian Sign Language (BISINDO) from a webcam.
 
 Based in Indonesia · [LinkedIn](https://www.linkedin.com/in/suhardianto-rimanda)
 
